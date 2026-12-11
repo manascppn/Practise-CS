@@ -1,4 +1,5 @@
-﻿public class Main {
+﻿// Main script
+public class Main {
     public static String greet(String name) {
         return "Hello, " + name;
     }
